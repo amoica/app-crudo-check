@@ -1,0 +1,17 @@
+Expo sdk 53-54
+
+expo-sqlite
+
+app de checklist o observaciones
+la idea marcar observación en zona sin conexión y poder tomar y ubicación y sincronizaar los datos
+
+1. Siempre local
+2. etiquetar cada registro con un estado
+3. cuando tenga conexión  se leen todos los pendientes y se envian al backend 
+4. revisar actualizaciones del back 
+
+Expo recomienda local-first
+
+expo-sqlite -> es oficial 
+Router de Expo
+
